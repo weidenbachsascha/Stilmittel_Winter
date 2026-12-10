@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#091e20"><title>Das verschlossene Winterarchiv</title>
+<style>
+:root{color-scheme:dark;--ink:#f7f3e5;--soft:#becec7;--gold:#ffda8b;--green:#143336;--line:#52716a;--red:#a53842}*{box-sizing:border-box}body{margin:0;background:#091e20;color:var(--ink);font:1rem/1.55 "Trebuchet MS",system-ui,sans-serif}button,input,textarea{font:inherit}button{cursor:pointer}button:focus-visible,input:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--gold);outline-offset:4px}header{border-bottom:1px solid #345250}.bar,main{max-width:1120px;margin:auto;padding:16px 24px}.bar{display:flex;justify-content:space-between;align-items:center;gap:12px}.brand{font-weight:800;letter-spacing:.07em;color:var(--gold)}.eyebrow{font-size:.875rem;letter-spacing:.14em;text-transform:uppercase;font-weight:800;color:var(--gold);margin:0}.hero{position:relative;overflow:hidden;border:1px solid var(--line);border-radius:24px;padding:clamp(22px,6vw,65px);margin:14px 0 24px;background:radial-gradient(ellipse at 82% 32%,#486c62,#193b3c 42%,#112a2e 75%)}.hero:after{content:"";position:absolute;inset:0;pointer-events:none;background-image:radial-gradient(circle,#fff 1px,transparent 1.8px),radial-gradient(circle,#ffdc9a 1.5px,transparent 2.4px);background-size:47px 59px,79px 87px;background-position:4px 11px,19px 2px;opacity:.24}.hero-copy{position:relative;z-index:2;max-width:580px}.hero p:not(.eyebrow){max-width:490px}.seal{position:absolute;right:5%;top:50%;transform:translateY(-50%) rotate(9deg);width:clamp(130px,24vw,260px);aspect-ratio:1;border:8px double #ffda8b72;border-radius:50%;display:grid;place-items:center;color:var(--gold);background:radial-gradient(circle,#842935,#431f2b 73%);box-shadow:0 12px 45px #061518aa,inset 0 0 24px #291323;font:clamp(62px,13vw,144px)/1 Baskerville,"Palatino Linotype",Palatino,serif}.seal span{filter:drop-shadow(0 3px 4px #210f16)}h1,h2{font-family:Baskerville,"Palatino Linotype",Palatino,serif;line-height:1.04}h1{font-size:clamp(2.6rem,6.1vw,5.25rem);max-width:630px;margin:.16em 0 .23em}h2{font-size:clamp(1.7rem,4vw,2.55rem);margin:.35em 0 .55em}p{margin:.65em 0}.layout{display:grid;grid-template-columns:256px minmax(0,1fr);gap:20px;align-items:start}.panel{padding:clamp(16px,3vw,30px);border:1px solid var(--line);background:var(--green);border-radius:18px}aside.panel{padding:17px}.rail{display:grid;gap:8px;margin-top:12px}.rail button{text-align:left}.rail button[aria-current=step]{border-color:var(--gold);background:#304541;color:var(--gold)}button{border:1px solid var(--line);border-radius:9px;padding:9px 13px;background:#1a3b3e;color:var(--ink);font-weight:650}button:hover:not(:disabled){filter:brightness(1.22)}button:disabled{opacity:.52;cursor:default}.primary{background:var(--gold);color:#231a11;border-color:var(--gold)}.muted,small{color:var(--soft)}.digits{display:flex;gap:7px;margin:12px 0}.digits span{flex:1;display:grid;place-items:center;min-height:39px;border:1px solid var(--line);color:var(--gold);background:#102729;border-radius:6px;font:700 1.1rem ui-monospace,monospace}.quote{margin:18px 0;border-left:4px solid var(--gold);padding:13px 17px;background:#10292b;font:1.24rem/1.45 Baskerville,"Palatino Linotype",Palatino,serif}.options{display:grid;gap:8px}.options button{text-align:left}.options .right{border-color:#9bd5ab;background:#234b39}.options .wrong{border-color:#ff9e9e;background:#522f36}.tools{display:flex;gap:8px;flex-wrap:wrap;margin-top:15px}.feedback{margin-top:12px}.feedback:empty{margin:0}.good{color:#c1efc9}.bad{color:#ffd0c7}details{margin-top:10px;border-top:1px solid var(--line);padding-top:10px}summary{cursor:pointer;font-weight:700;color:var(--gold)}textarea,input{width:100%;border:1px solid var(--line);border-radius:9px;padding:11px;background:#0d2528;color:var(--ink)}input{max-width:205px;letter-spacing:.25em}textarea{min-height:105px;resize:vertical}.practice{margin-top:22px;border-top:1px solid var(--line);padding-top:12px}.practice h3{margin:.45em 0}.practice textarea{margin-top:6px}.story{color:var(--soft)}.foot{margin:20px 0;color:var(--soft);font-size:.875rem}.lex{margin-top:20px}.lex details p{margin:.4em 0}.progress{height:6px;background:#0d2528;border-radius:6px;overflow:hidden}.progress i{display:block;height:100%;background:var(--gold)}[hidden]{display:none!important}@media(max-width:800px){.seal{right:-55px;opacity:.34}.hero-copy{max-width:530px}}@media(max-width:650px){.bar,main{padding:12px}.layout{grid-template-columns:1fr}.rail{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style></head>
+<body><header><div class="bar"><span class="brand">❄ WINTERARCHIV</span><button id="lexButton">Stilmittel-Lexikon</button></div></header>
+<main><section class="hero"><div class="hero-copy"><p class="eyebrow">Deutsch · Fachoberschule Sachsen · Klasse 11</p><h1>Das verschlossene Winterarchiv</h1><p>Kurz vor Weihnachten fällt die Archivtür ins Schloss. Fünf Siegel sichern die verschollene Winterchronik. Untersucht die Texte, rettet die Chronik und schreibt ihre letzte Seite selbst.</p><button class="primary" id="start">Spiel starten oder fortsetzen</button></div><div class="seal" aria-hidden="true"><span>❄</span></div></section>
+<div class="layout" id="game"><aside class="panel"><p class="eyebrow">Eure Codeziffern</p><div id="digits" class="digits"></div><div class="progress" id="progress" role="progressbar" aria-label="Gelöste Aufgaben" aria-valuemin="0" aria-valuemax="20"><i></i></div><p id="count" class="muted"></p><nav class="rail" id="rail" aria-label="Räume"></nav></aside><section id="room" class="panel" aria-labelledby="roomTitle"></section></div>
+<section class="panel lex" id="lex" hidden><h2 tabindex="-1">Stilmittel-Lexikon</h2><p>Definition, Beispiel und mögliche Wirkung im jeweiligen Text.</p><div id="entries"></div></section>
+<p class="foot">Spielt allein oder zu zweit. Für eine ausführliche Runde mit allen Schreibaufträgen sind etwa 45–60 Minuten eingeplant. Euer Fortschritt und eure Texte bleiben in diesem Browser, sofern er lokale Speicherung zulässt.</p>
+</main><script>
+"use strict";
+const entries = [
+["Metapher","Bildhafte Übertragung: Ein Ausdruck wird aus seinem üblichen Zusammenhang in einen anderen übertragen.","Der Adventskalender ist ein Lichtblick in der Prüfungswoche.","Das Bild vom Licht in einer dunklen Situation macht die Erleichterung anschaulich."],
+["Vergleich","Verknüpft zwei Sachverhalte mit vergleichendem „wie“ oder „als“.","Der Schulhof glänzte wie ein Spiegel.","Das Spiegelbild lässt die glatte Eisfläche vorstellbar werden."],
+["Personifikation","Schreibt Dingen, Begriffen oder Tieren menschliche Eigenschaften oder Handlungen zu.","Die alte Tür ächzte und beschwerte sich.","Das menschliche Verhalten lässt die Tür wie eine Figur in einer Geschichte erscheinen."],
+["Rhetorische Frage","Eine Frage, die keine Antwort erwartet und eine Haltung nahelegt.","Wer möchte schon an Heiligabend allein im Dunkeln sitzen?","Die Frage legt die Antwort „niemand“ nahe und kann Zustimmung erzeugen."],
+["Aufzählung / Akkumulation","Eine Aufzählung reiht Wörter oder Satzteile aneinander. Bei einer Akkumulation häufen sich thematisch verwandte Begriffe.","Zimt, Nelken, Kardamom – schon im Flur roch es nach Gebäck.","Die Gewürzliste macht den Geruch durch konkrete Einzelheiten vorstellbar."],
+["Hyperbel","Eine auffällige, wörtlich oft unglaubwürdige Übertreibung.","Seit tausend Wintern warte ich auf den Bus!","Die übertriebene Zeitangabe macht die Ungeduld deutlich."],
+["Antithese","Stellt gegensätzliche Begriffe oder Gedanken einander gegenüber.","Draußen Kälte, drinnen Wärme.","Der Gegensatz lässt das Gebäude als Zufluchtsort erscheinen."],
+["Anapher","Wiederholt ein Wort oder eine Wortgruppe am Anfang aufeinanderfolgender Sätze oder Satzteile.","Wir wollen Wärme. Wir wollen Licht. Wir wollen Gesellschaft.","Der wiederholte Beginn gibt den Forderungen Rhythmus und Nachdruck."],
+["Alliteration","Mindestens zwei benachbarte oder aufeinanderfolgende Wörter beginnen mit demselben Laut.","Frostige Flocken fallen.","Der wiederholte f-Laut verbindet die Wörter klanglich und macht die Zeile einprägsam."],
+["Ellipse","Lässt Wörter aus, die sich aus dem Kontext ergänzen lassen.","Schon wieder geschlossen?","Die verkürzte Frage lenkt den Blick direkt auf die Enttäuschung und klingt spontan."]
+];
+const rooms = [
+ {name:"Die Eingangshalle",digit:"7",tasks:[
+ ["Vor uns lag ein Meer aus Lichtern.","Welches Stilmittel steckt in „ein Meer aus Lichtern“?",["Vergleich","Metapher","Akkumulation"],1,"Suche nach einem Ausdruck aus einem anderen Bedeutungsbereich.","„Meer“ überträgt die Vorstellung von Weite und Fülle auf die vielen Lichter."],
+ ["Der Schnee knirschte unter den Stiefeln wie zerbrechendes Glas.","Welche Wirkung hat der Vergleich in dieser Szene?",["Er lässt jeden Schritt scharf und bedrohlich klingen.","Er stellt zwei Personen einander gegenüber.","Er macht die Schneefläche besonders weich."],0,"Achte auf den Klang von zerbrechendem Glas.","Das Klirren macht das Geräusch vorstellbar und lässt die Schritte gefährlich wirken."]]},
+ {name:"Die Kaminbibliothek",digit:"2",tasks:[
+ ["Der Wind flüsterte mir ein Geheimnis zu.","Welches Stilmittel macht den Wind zum Erzähler?",["Ellipse","Hyperbel","Personifikation"],2,"Wer kann normalerweise ein Geheimnis flüstern?","Das menschliche Flüstern lässt den Wind wie eine geheimnisvolle Figur handeln."],
+ ["Wer würde bei dieser Kälte die Tür offen lassen?","Was will die Figur mit ihrer rhetorischen Frage erreichen?",["Sie will die Außentemperatur erfahren.","Sie fordert indirekt dazu auf, die Tür zu schließen.","Sie fragt nach dem Namen der letzten Person im Raum."],1,"Welche Antwort scheint für die Figur selbstverständlich?","Die Antwort „niemand“ liegt nahe. Dadurch wirkt die Aufforderung, die Tür zu schließen, nachdrücklicher."]]},
+ {name:"Die Gewürzkammer",digit:"4",tasks:[
+ ["Zimt, Nelken und Anis erfüllten die Kammer mit Weihnachtsduft.","Warum ist die Gewürzliste eine Akkumulation?",["Weil sie mit einem gemeinsamen Anfangslaut arbeitet.","Weil sie eine Übertreibung enthält.","Weil sie mehrere Begriffe aus demselben Themenfeld anhäuft."],2,"Welcher Oberbegriff passt zu allen drei Wörtern?","Die drei Gewürze gehören zusammen. Ihre Nennung macht den Duft anschaulicher."],
+ ["Ich habe eine Ewigkeit auf den Schlüssel gewartet!","Welche Wirkung hat die Hyperbel?",["Sie verstärkt die Ungeduld der wartenden Figur.","Sie nennt die Dauer so präzise wie möglich.","Sie betont die Jahreszeit."],0,"Kann jemand buchstäblich eine Ewigkeit warten?","„Eine Ewigkeit“ übertreibt die Wartezeit und vermittelt den Frust der Figur."]]},
+ {name:"Der Spiegelsaal",digit:"9",tasks:[
+ ["Auf dem Hof herrschte Stille, im Festsaal tobte der Lärm.","Welches Stilmittel hebt den Unterschied zwischen Hof und Saal hervor?",["Anapher","Antithese","Vergleich"],1,"Stelle „Stille“ und „Lärm“ einander gegenüber.","Die gegensätzlichen Geräuschkulissen lassen den Wechsel vom Hof zum Festsaal abrupt wirken."],
+ ["Wir suchen das Siegel. Wir suchen den Schlüssel. Wir suchen den Ausgang.","Welche Wirkung hat die Anapher „Wir suchen“?",["Sie kehrt die Reihenfolge der Wörter um.","Sie verschleiert, wer handelt.","Sie gibt der Suche Rhythmus und betont ihre Dringlichkeit."],2,"Achte auf den Beginn aller drei Sätze.","Der wiederholte Satzanfang betont das gemeinsame Handeln und steigert den Nachdruck."]]},
+ {name:"Der Glockenturm",digit:"6",tasks:[
+ ["Die Durchsage soll als Alliteration im Gedächtnis bleiben.","Welche Zeile eignet sich dafür?",["Flinke Füchse folgen der Spur.","Leise fällt der Schnee.","Wir warten. Wir hoffen."],0,"Sprich die ersten drei Wörter jeder Antwort laut.","„Flinke Füchse folgen“ wiederholt den f-Laut. Der Gleichklang macht die Zeile einprägsam."],
+ ["Eine Figur ruft: „Schnell ins Archiv!“","Was bewirkt die Ellipse in dieser Situation?",["Sie verlangsamt das Geschehen durch eine ausführliche Erklärung.","Sie macht die Aufforderung kurz und dringlich.","Sie erzeugt einen Gegensatz zwischen zwei Orten."],1,"Ergänze gedanklich „Geht“ oder „Lauft“ am Anfang.","Die ausgelassene Aufforderungsform lässt die Zeile wie einen knappen Zuruf klingen."]]}
+];
+const additions=[
+ {
+  story:"Zwischen den Lichterketten liegt ein Hilferuf. Wer ihn geschrieben hat, versteckt Hinweise in den Bildern.",
+  tasks:[
+   ["Die letzten Minuten vor der Schließung rannen davon wie Wasser durch ein Sieb.","Welche Eigenschaft der Zeit macht der Vergleich anschaulich?",["Man kann die Minuten kaum festhalten.","Die Zeit wird am Ende langsamer.","Alle Minuten vergehen unterschiedlich schnell."],0,"Was passiert mit Wasser, das du in ein Sieb gießt?","Das Wasser fließt sofort hindurch. So wirkt die Zeit im letzten Moment vor der Schließung unaufhaltsam."],
+   ["Im Brief steht „ein Funke Hoffnung“. Ihr sollt daraus einen ausdrücklichen Vergleich machen.","Welche Fassung schafft das und erhält die Bildidee?",["Die Hoffnung glimmt wie ein kleiner Funke.","Der Funke hofft auf ein Feuer.","Die Hoffnung ist das letzte Licht."],0,"Verknüpft die Hoffnung und den Funken mit einem Vergleichswort.","„Wie“ macht den Vergleich ausdrücklich. Die kleine, noch vorhandene Chance bleibt im Bild erkennbar."]
+  ],
+  practice:["Beschreibt dieselben Lichter einmal bedrohlich und einmal einladend. Schreibt dafür je einen Satz. Verwendet in einem Satz eine Metapher und im anderen einen Vergleich.","„Die Lichter waren glühende Augen im Dunkeln.“ Die Metapher lässt die Figur sich beobachtet fühlen. „Die Lichter schimmerten wie Kerzen in einem warmen Fenster.“ Der Vergleich verbindet das Licht mit Geborgenheit."]
+ },
+ {
+  story:"Am Kamin streiten zwei Figuren darüber, ob sie den letzten Baum aus dem verschneiten Garten hereinholen sollen.",
+  tasks:[
+   ["Der Baum schüttelte den Kopf, als der Wind an seinen Zweigen zerrte.","Welche Formulierung erklärt die Wirkung der Personifikation am genauesten?",["Die Formulierung zeigt, aus welcher Richtung der Wind weht.","Das Kopfschütteln lässt den Baum wirken, als wehre er sich gegen das Hereinholen.","Das Kopfschütteln beweist, dass der Baum mit den Figuren spricht."],1,"Welche Haltung drückt Kopfschütteln bei Menschen oft aus?","Der menschliche Gestus des Kopfschüttelns wirkt wie Widerspruch. Der Baum erscheint so als Beteiligter am Streit."],
+   ["Eine Figur will ihre Begleitung vom Fällen abbringen. Die Antwort steht für sie bereits fest.","Welche Zeile eignet sich als rhetorische Frage?",["Wo liegt die Säge?","Ist der Baum größer als zwei Meter?","Wer würde einem so schönen Baum freiwillig die Axt ansetzen?"],2,"Welche Frage verrät die Haltung der Figur schon durch ihre Wortwahl?","„So schön“ und „freiwillig“ legen die Antwort „niemand“ nahe. Die Figur drängt damit auf Zustimmung."]
+  ],
+  practice:["Schreibt zwei kurze Dialogzeilen. Eine Figur verwendet eine rhetorische Frage, um die andere zum Aufbruch zu bewegen. Die Antwort der zweiten Figur soll zeigen, ob sie sich überzeugen lässt.","„Wer wartet denn freiwillig, bis die Tür festfriert?“ – „Schon gut, ich hole meine Jacke.“ Die erwartete Antwort „niemand“ macht aus der Frage einen indirekten Appell."]
+ },
+ {
+  story:"Aus der Küche dringen Weihnachtsduft und aufgeregte Stimmen. Im Rezeptbuch steckt ein Bericht über die hektischen Vorbereitungen.",
+  tasks:[
+   ["Im Vorratsraum stapelten sich Mandeln, Walnüsse, Haselnüsse und Pistazien.","Welche Aussage unterscheidet Aufzählung und Akkumulation hier richtig?",["Die Reihe ist eine Akkumulation, weil alle Wörter denselben Anfangslaut haben.","Die Reihe ist eine Aufzählung und zugleich eine Akkumulation, weil alle Begriffe zum selben Themenfeld gehören.","Die Reihe ist eine Antithese, weil sich die Zutaten widersprechen."],1,"Sucht zuerst die Reihung und dann einen gemeinsamen Oberbegriff.","Die Satzteile sind aufgereiht. Weil sie alle zum Themenfeld Nüsse und Kerne gehören, bildet die Aufzählung zugleich eine Akkumulation."],
+   ["Eine Figur sagt über das Chaos: „Die halbe Welt stand heute in unserer Küche.“","Wie schreibt ihr die Aussage als sachliche Meldung um?",["Heute war die Küche vollkommen grenzenlos.","Heute stand tatsächlich die Hälfte aller Menschen in der Küche.","Heute befanden sich zeitweise viele Personen in der Küche."],2,"Ersetzt die übertriebene Menge durch eine glaubwürdige Formulierung.","Die sachliche Fassung behält die Information über die vielen Personen bei. Die Hyperbel hebt zusätzlich hervor, wie überfüllt sich die Küche anfühlte."]
+  ],
+  practice:["Schreibt eine nüchterne Meldung und eine dramatische Version derselben Küchenszene. Verwendet in der dramatischen Fassung eine Akkumulation und eine Hyperbel.","„Beim Backen gingen drei Bleche gleichzeitig in den Ofen.“ Dramatisch: „Sterne, Kipferl, Herzen – wir hätten eine ganze Stadt satt bekommen!“ Die Reihung zeigt die Vielfalt, die Hyperbel überzeichnet die Menge."]
+ },
+ {
+  story:"Eine Rede soll beim Winterfest an die Menschen erinnern, die draußen auf Hilfe warten. Im Spiegel findet ihr zwei Fassungen.",
+  tasks:[
+   ["Für uns ist das hier ein Fest. Für andere ist dieselbe Nacht ein Kampf gegen die Kälte.","Welche Funktion erfüllt die Antithese in einer Spendenrede?",["Sie zeigt, wie unterschiedlich Menschen dieselbe Nacht erleben, und stützt den Aufruf zur Hilfe.","Sie berechnet, wie viele Menschen am Fest teilnehmen.","Sie stellt dieselbe Haltung mit zwei gleichbedeutenden Begriffen dar."],0,"Vergleicht, was dieselbe Nacht für zwei Gruppen bedeutet.","Der Kontrast zwischen Fest und Kampf gegen die Kälte lenkt die Aufmerksamkeit auf ungleiche Lebensbedingungen und begründet den Appell."],
+   ["Eine Plakatzeile soll dreimal mit denselben Wörtern beginnen und so die Einladung verstärken.","Welche Fassung verwendet dafür eine Anapher?",["Heute teilen wir Wärme und heute teilen wir Brot.","Teilt heute. Wartet heute. Helft heute.","Heute teilen wir Wärme. Heute teilen wir Brot. Heute teilen wir Zeit."],2,"Lest nur den Anfang jedes einzelnen Satzes.","Der wiederholte Beginn „Heute teilen wir“ verbindet die drei Handlungen und legt den Schwerpunkt auf gemeinsames Teilen."]
+  ],
+  practice:["Schreibt für eine Aktion am Winterfest einen Aufruf aus drei Sätzen mit einer Anapher. Erklärt anschließend, welchen Teil eures Appells die Wiederholung betont.","„Wir teilen Brot. Wir teilen Zeit. Wir teilen Wärme.“ Der wiederholte Anfang „Wir teilen“ hebt die gemeinsame Verantwortung hervor und gibt dem Aufruf einen regelmäßigen Rhythmus."]
+ },
+ {
+  story:"Die Glocken schweigen. Eine Durchsage und eine hastig gekritzelte Notiz verraten, wie sich das ändern lässt.",
+  tasks:[
+   ["Für das Winterfest stehen drei Slogans zur Wahl. Entscheidend ist der Anfangslaut.","In welcher Fassung beginnen die beiden hervorgehobenen Wörter trotz unterschiedlicher Buchstaben mit demselben Laut?",["„Viel Winterfreude“ mit „viel“ und „Winterfreude“.","„Funkelnde Vielfalt“ mit „funkelnde“ und „Vielfalt“.","„Festliche Vasen“ mit „festliche“ und „Vasen“."],1,"Sprecht „viel“ und „Vasen“ laut. Klingt das V jeweils gleich?","„Funkelnde“ und „Vielfalt“ beginnen mit dem f-Laut. Bei „Vasen“ klingt das V anders. Für die Alliteration zählt der Laut."],
+   ["Auf dem Zettel steht: „Hoch zum Turm. Dann links.“","Warum passt die Ellipse zur hastig geschriebenen Wegbeschreibung?",["Die fehlenden Verben verstecken die Richtung.","Die kurzen Fragmente beschreiben den Turm besonders ausführlich.","Die Richtungsangaben stehen im Vordergrund. Die Handlung lässt sich aus dem Kontext ergänzen."],2,"Ergänzt vor „hoch“ und „links“ jeweils eine passende Aufforderung.","Aus dem Zusammenhang lässt sich etwa „Geht“ ergänzen. Die Verkürzung macht die Anweisungen schnell erfassbar."]
+  ],
+  practice:["Verfasst einen einprägsamen Slogan mit Alliteration für den Weihnachtsbasar. Schreibt danach eine kurze elliptische Durchsage, die Menschen zur Kasse lotst. Erklärt, warum ihr für die beiden Zwecke unterschiedliche Mittel gewählt habt.","„Kekse, Kerzen, Kleinigkeiten“ bleibt durch den k-Laut im Ohr und benennt das Angebot. „Zur Kasse? Gleich links!“ konzentriert sich auf die Orientierung und lässt sich schnell erfassen."]
+ }
+];
+rooms.forEach((room,index)=>{
+ const {story,tasks,practice}=additions[index];
+ Object.assign(room,{story,practice});
+ room.tasks.push(...tasks);
+});
+const perRoom=rooms[0].tasks.length;
+const total=rooms.length*perRoom;
+const key="winterarchiv-fos-11-ausfuehrlich-v1";
+const fresh=()=>({solved:0,opened:false,draft:"",notes:{}});
+let state=fresh();
+try {
+ const data=JSON.parse(localStorage.getItem(key));
+ if(data && Number.isInteger(data.solved) && data.solved>=0 && data.solved<=total) state={solved:data.solved,opened:data.solved===total && data.opened===true,draft:typeof data.draft==="string"?data.draft:"",notes:data.notes && typeof data.notes==="object"?data.notes:{}};
+} catch {}
+function save(){try{localStorage.setItem(key,JSON.stringify(state));}catch{}}
+const room=document.querySelector("#room"), rail=document.querySelector("#rail");
+let active=Math.floor(state.solved/perRoom), review=false;
+const title=()=>room.querySelector("h2").focus();
+function openRoom(index){active=index;review=false;render();title();}
+function sidebar(){
+ document.querySelector("#digits").innerHTML=rooms.map(({digit},i)=>'<span aria-label="Ziffer '+(i+1)+': '+(state.solved>=perRoom*(i+1)?digit:'verborgen')+'">'+(state.solved>=perRoom*(i+1)?digit:'·')+'</span>').join("");
+ document.querySelector("#count").textContent=state.solved+" von "+total+" Rätseln gelöst";
+ const meter=document.querySelector("#progress");meter.setAttribute("aria-valuenow",state.solved);meter.firstElementChild.style.width=state.solved/total*100+"%";
+ rail.replaceChildren();
+ [...rooms.map(item=>item.name),"Der Tresor"].forEach((name,index)=>{
+ const button=document.createElement("button");button.textContent=name+(index<rooms.length&&state.solved>=perRoom*(index+1)?" ✓":"");
+ button.disabled=state.solved<perRoom*index;
+ if(index===active)button.setAttribute("aria-current","step");
+ button.onclick=()=>openRoom(index);rail.append(button);
+ });
+}
+function render(){
+ sidebar();
+ if(active===rooms.length){vault();return;}
+ const data=rooms[active], taskNumber=Math.min(perRoom-1,Math.max(0,state.solved-active*perRoom));
+ const completed=state.solved>=perRoom*(active+1);
+ const header='<p class="eyebrow">Siegel '+(active+1)+' von 5</p><h2 id="roomTitle" tabindex="-1">'+data.name+'</h2><p class="story">'+data.story+'</p>';
+ if(completed&&!review){
+  room.innerHTML=header+'<p class="good">Siegel geöffnet. Eure Codeziffer lautet <strong>'+data.digit+'</strong>.</p><div class="tools"><button class="primary" data-next>Weiter zum '+(active===4?'Tresor':'nächsten Raum')+'</button><button data-review>Aufgaben ansehen</button></div>';
+  const [prompt,model]=data.practice;
+room.insertAdjacentHTML("beforeend",'<section class="practice"><h3>Anwendung im Schreibatelier</h3><p id="practicePrompt">'+prompt+'</p><label for="practiceAnswer">Eure Schreibantwort</label><textarea id="practiceAnswer" aria-describedby="practicePrompt"></textarea><details><summary>Musterlösung vergleichen</summary><p>'+model+'</p></details></section>');
+const response=room.querySelector("#practiceAnswer");
+response.value=state.notes[active]??"";
+response.oninput=()=>{state.notes[active]=response.value;save();};
+room.querySelector("[data-next]").onclick=()=>openRoom(active+1);
+  room.querySelector("[data-review]").onclick=()=>{review=true;render();title();};
+  return;
+ }
+ if(completed){
+  room.innerHTML=header+data.tasks.map(([example,question,options,solution,hint,why])=>'<div class="quote">'+example+'</div><p><strong>'+question+'</strong></p><p>'+options[solution]+'</p><p class="good">'+why+'</p>').join("")+'<button data-back>Zur Raumübersicht</button>';
+  room.querySelector("[data-back]").onclick=()=>openRoom(active);return;
+ }
+ const [example,question,options,solution,hint,why]=data.tasks[taskNumber];
+ room.innerHTML=header+'<p class="muted">Aufgabe '+(taskNumber+1)+' von '+perRoom+'</p><div class="quote">'+example+'</div><p id="question"><strong>'+question+'</strong></p><div class="options" role="group" aria-labelledby="question">'+options.map(option=>'<button>'+option+'</button>').join("")+'</div><p class="feedback" aria-live="polite"></p><div class="tools"><button data-hint>Hinweis anzeigen</button><button class="primary" data-continue hidden>'+(taskNumber<perRoom-1?'Nächste Aufgabe':'Siegel öffnen')+'</button></div><p class="muted" data-clue hidden>'+hint+'</p>';
+ const feedback=room.querySelector(".feedback"), buttons=[...room.querySelectorAll(".options button")], next=room.querySelector("[data-continue]");
+ room.querySelector("[data-hint]").onclick=event=>{const clue=room.querySelector("[data-clue]");clue.hidden=!clue.hidden;event.target.textContent=clue.hidden?"Hinweis anzeigen":"Hinweis ausblenden";};
+ buttons.forEach((button,index)=>button.onclick=()=>{
+  if(index!==solution){button.classList.add("wrong");feedback.className="feedback bad";feedback.textContent="Versucht es noch einmal. Der Hinweis hilft euch bei der Textstelle.";return;}
+  buttons.forEach(option=>{option.disabled=true;});
+  button.classList.add("right");feedback.className="feedback good";feedback.textContent="Richtig. "+why;
+  state.solved++;save();sidebar();next.hidden=false;next.focus();
+ });
+ next.onclick=()=>{render();title();};
+}
+function vault(){
+ room.innerHTML='<p class="eyebrow">Finale</p><h2 id="roomTitle" tabindex="-1">'+(state.opened?'Das Archiv ist gerettet!':'Der Tresor')+'</h2>';
+ if(!state.opened){
+  room.innerHTML+='<p>Gebt die fünf Ziffern in der Reihenfolge der Räume ein.</p><form><label for="code">Tresorcode</label><div class="tools"><input id="code" inputmode="numeric" pattern="[0-9]{5}" maxlength="5" required aria-describedby="codeFeedback"><button class="primary">Tresor öffnen</button></div><p id="codeFeedback" class="feedback bad" aria-live="polite"></p></form>';
+  room.querySelector("form").onsubmit=event=>{
+   event.preventDefault();
+   if(room.querySelector("#code").value!==rooms.map(item=>item.digit).join("")){room.querySelector("#codeFeedback").textContent="Der Code passt noch nicht. Lest die Ziffern von links nach rechts.";return;}
+   state.opened=true;save();render();title();
+  };return;
+ }
+ room.innerHTML+='<p>Die Tür springt auf. Im Tresor liegt die letzte Seite der Winterchronik.</p><h3>Schreibduell: Die letzte Seite</h3><p>Schreibt 5–7 Sätze, in denen eine Figur das Archiv verlässt. Wählt eine Stimmung, etwa Erleichterung, Anspannung oder Einsamkeit. Verwendet eine <strong>Personifikation</strong>, eine <strong>Antithese</strong> und ein drittes Stilmittel eurer Wahl. Zitiert danach alle drei Stellen, benennt die Mittel und erklärt jeweils, welche Wirkung sie in genau dieser Szene haben. Überarbeitet zum Schluss einen Satz so, dass sich die Stimmung ändert, und begründet eure Änderung.</p><label for="draft">Euer Text und eure Wirkungsanalyse</label><textarea id="draft" placeholder="Als die Figur die Tür öffnete …"></textarea><details><summary>Musterlösung und Selbstcheck</summary><p>„Der Wind flüsterte ihr ein Lebewohl zu. Drinnen war es warm und laut gewesen, draußen empfingen sie Kälte und Stille. Sie zog ihren Mantel enger. Noch ein Schritt. Hinter ihr fiel die Tür leise ins Schloss.“</p><p><strong>Personifikation:</strong> „Der Wind flüsterte ihr ein Lebewohl zu“ lässt die Nacht wie eine vertraute Figur wirken. <strong>Antithese:</strong> „warm und laut“ gegenüber „Kälte und Stille“ hebt den Übergang von der Feier in die einsame Winternacht hervor.</p><p><strong>Ellipse:</strong> „Noch ein Schritt“ unterbricht das flüssige Erzählen und hält den Moment des Zögerns fest. Eine düsterere Überarbeitung wäre „Der Wind zischte ihr eine Warnung zu.“ Das feindselige Zischen verwandelt den vertrauten Abschied in eine Bedrohung.</p><p><strong>Selbstcheck:</strong> Habt ihr alle drei Stellen zitiert, korrekt benannt und ihre Wirkung an der konkreten Wortwahl erklärt? Ist die veränderte Stimmung im überarbeiteten Satz erkennbar?</p></details><div class="tools"><button data-reset>Neues Spiel</button></div>';
+ const draft=room.querySelector("#draft");draft.value=state.draft;
+ draft.oninput=()=>{state.draft=draft.value;save();};
+ room.querySelector("[data-reset]").onclick=()=>{if(confirm("Fortschritt und Schreibantwort auf diesem Gerät zurücksetzen?")){state=fresh();save();openRoom(0);}};
+}
+document.querySelector("#entries").innerHTML=entries.map(([term,definition,example,effect])=>'<details><summary>'+term+'</summary><p>'+definition+'</p><p class="quote">'+example+'</p><p><strong>Wirkung:</strong> '+effect+'</p></details>').join("");
+const lex=document.querySelector("#lex"),lexButton=document.querySelector("#lexButton");
+lexButton.setAttribute("aria-controls","lex");lexButton.setAttribute("aria-expanded","false");
+lexButton.onclick=()=>{lex.hidden=!lex.hidden;lexButton.setAttribute("aria-expanded",String(!lex.hidden));if(!lex.hidden){lex.querySelector("h2").focus();lex.scrollIntoView({block:"start"});}};
+document.querySelector("#start").onclick=()=>openRoom(Math.floor(state.solved/perRoom));
+render();
+</script></body></html>
